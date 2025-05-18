@@ -1,6 +1,6 @@
 # Heading 1
 
-Hi My Name Is Rahul Jaiswal
+**Hi My Name Is Rahul Jaiswal**
 
 ## Heading 2
 
