@@ -24,7 +24,7 @@ Welcome to the Rahul01 wiki!
 
 <div align="Middle">
     <a href="https://www.youtube.com/watch?v=5Ur4A23T6PA">
-<img src="https://img.youtube.com/vi/5Ur4A23T6PA/0.jpg" style="width=100%;">
+<img src="https://img.youtube.com/vi/PiMCsMadO8o/0.jpg" style="width=100%;">
 </a>
 </div>
 
